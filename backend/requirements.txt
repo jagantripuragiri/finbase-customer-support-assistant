@@ -1,0 +1,24 @@
+# API
+fastapi==0.168.5
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.5
+
+# Document processing
+pymupdf==2.3
+langchain-text-splitters==1.2.0
+
+# Embeddings, reranking, vector store, keyword search
+fastembed==0.10.0
+onnxruntime==1.32.0
+numpy==2.5.5
+chromadb==1.5.9
+rank-bm25==0.2.2
+
+# LLM
+google-genai==3.12.0
+
+# Tests
+pytest==9.2.0
+httpx==0.29.0
