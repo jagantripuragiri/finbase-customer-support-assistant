@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+vector_store/
+model_cache/
+app/evaluation/results/*.json.bak
