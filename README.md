@@ -4,9 +4,11 @@ A Retrieval-Augmented Generation (RAG) assistant that answers customer questions
 
 | | |
 |---|---|
-| **Live app** | _DEPLOYED_FRONTEND_URL_ |
-| **API docs (Swagger)** | _DEPLOYED_BACKEND_URL_/docs |
+| **Live app** | https://finbase-support.vercel.app |
+| **API docs (Swagger)** | https://finbase-support-api.onrender.com/docs |
 | **Video walkthrough (≤ 5 min)** | _VIDEO_URL_ |
+
+> The API runs on Render's free tier: the first request after ~15 minutes of inactivity wakes the service (about a minute); after that answers take ~5-7 s (≈2 s on a normal laptop CPU).
 
 ---
 
@@ -402,7 +404,7 @@ All 41 rows with full answers are in [`answer_report.md`](backend/app/evaluation
 - **Frontend**: Vercel, root directory `frontend`, env `VITE_API_URL=<backend URL>`.
 - Persistence: the index is built into the deploy artefact and re-created automatically at startup if storage is wiped.
 
-Deployed URLs: see the table at the top.
+Deployed: frontend on **Vercel** (https://finbase-support.vercel.app), backend on **Render free** from `render.yaml` (https://finbase-support-api.onrender.com). Hugging Face Docker Spaces were the first choice (2 vCPU) but now require a paid plan; the Dockerfile still works on any container host.
 
 ## 23. Limitations
 
