@@ -15,4 +15,6 @@ services:
       - key: GEMINI_API_KEY
         sync: false
       - key: FRONTEND_URL
-        sync: false
+        value: https://finbase-support.vercel.app
+      - key: OMP_NUM_THREADS
+        value: "1"
