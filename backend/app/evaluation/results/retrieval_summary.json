@@ -1,0 +1,414 @@
+{
+  "generated_at": "2026-12-26 14:59",
+  "k": 4,
+  "production": {
+    "hit@k": 1.0,
+    "precision@k": 0.613,
+    "recall@k": 1.0,
+    "mrr@10": 0.973,
+    "ms_per_query": 278.4,
+    "n_questions": 37
+  },
+  "production_by_type": {
+    "direct": {
+      "n": 11,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "numerical": {
+      "n": 5,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "comparison": {
+      "n": 1,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "conditional": {
+      "n": 6,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "multi-condition": {
+      "n": 6,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "paraphrased": {
+      "n": 3,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "explicit-exclusion": {
+      "n": 1,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "multi-part": {
+      "n": 1,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "conflict": {
+      "n": 1,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "cross-document": {
+      "n": 1,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    },
+    "adversarial": {
+      "n": 1,
+      "hit@k": 1.0,
+      "recall@k": 1.0
+    }
+  },
+  "experiments": [
+    {
+      "group": "production",
+      "config": "hybrid + rerank, routing off, chunk 900",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 278.4
+    },
+    {
+      "group": "A. method",
+      "config": "dense only (MiniLM)",
+      "k": 4,
+      "hit@k": 0.973,
+      "precision@k": 0.473,
+      "recall@k": 0.95,
+      "mrr@10": 0.965,
+      "ms_per_query": 4.1
+    },
+    {
+      "group": "A. method",
+      "config": "BM25 only",
+      "k": 4,
+      "hit@k": 0.973,
+      "precision@k": 0.514,
+      "recall@k": 0.973,
+      "mrr@10": 0.92,
+      "ms_per_query": 0.6
+    },
+    {
+      "group": "A. method",
+      "config": "hybrid (dense + BM25, RRF)",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.514,
+      "recall@k": 0.977,
+      "mrr@10": 0.959,
+      "ms_per_query": 4.3
+    },
+    {
+      "group": "A. method",
+      "config": "dense + rerank",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.581,
+      "recall@k": 0.991,
+      "mrr@10": 0.973,
+      "ms_per_query": 279.0
+    },
+    {
+      "group": "A. method",
+      "config": "hybrid + rerank",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 319.6
+    },
+    {
+      "group": "B. routing",
+      "config": "routing = off",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 312.2
+    },
+    {
+      "group": "B. routing",
+      "config": "routing = boost",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.615,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 367.8
+    },
+    {
+      "group": "B. routing",
+      "config": "routing = filter",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 0.986,
+      "mrr@10": 0.973,
+      "ms_per_query": 448.5
+    },
+    {
+      "group": "C. chunking",
+      "config": "naive fixed 700/100, raw text (guide baseline)",
+      "k": 4,
+      "hit@k": 0.946,
+      "precision@k": 0.885,
+      "recall@k": 0.901,
+      "mrr@10": 0.935,
+      "ms_per_query": 339.7
+    },
+    {
+      "group": "C. chunking",
+      "config": "naive fixed 700/100, dense only",
+      "k": 4,
+      "hit@k": 0.892,
+      "precision@k": 0.77,
+      "recall@k": 0.869,
+      "mrr@10": 0.871,
+      "ms_per_query": 4.7
+    },
+    {
+      "group": "C. chunking",
+      "config": "section-aware, chunk 400/60",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.779,
+      "recall@k": 0.977,
+      "mrr@10": 0.986,
+      "ms_per_query": 223.5
+    },
+    {
+      "group": "C. chunking",
+      "config": "section-aware, chunk 1500/200",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.608,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 352.2
+    },
+    {
+      "group": "C. chunking",
+      "config": "section-aware, chunk 900/120 (production)",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 328.9
+    },
+    {
+      "group": "D. faq dedupe",
+      "config": "no dedupe (938 chunks), dense only",
+      "k": 4,
+      "hit@k": 0.946,
+      "precision@k": 0.905,
+      "recall@k": 0.914,
+      "mrr@10": 0.946,
+      "ms_per_query": 14.9
+    },
+    {
+      "group": "D. faq dedupe",
+      "config": "dedupe (398 chunks), dense only",
+      "k": 4,
+      "hit@k": 0.973,
+      "precision@k": 0.473,
+      "recall@k": 0.95,
+      "mrr@10": 0.965,
+      "ms_per_query": 8.3
+    },
+    {
+      "group": "D. faq dedupe",
+      "config": "no dedupe (938 chunks), hybrid + rerank",
+      "k": 4,
+      "hit@k": 0.946,
+      "precision@k": 0.885,
+      "recall@k": 0.914,
+      "mrr@10": 0.952,
+      "ms_per_query": 299.7
+    },
+    {
+      "group": "D. faq dedupe",
+      "config": "dedupe (398 chunks), hybrid + rerank",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 362.8
+    },
+    {
+      "group": "E. embeddings",
+      "config": "all-MiniLM-L6-v2, dense only",
+      "k": 4,
+      "hit@k": 0.973,
+      "precision@k": 0.473,
+      "recall@k": 0.95,
+      "mrr@10": 0.965,
+      "ms_per_query": 4.5
+    },
+    {
+      "group": "E. embeddings",
+      "config": "all-MiniLM-L6-v2, hybrid + rerank",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 386.3
+    },
+    {
+      "group": "E. embeddings",
+      "config": "bge-small-en-v1.5, dense only",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.568,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 6.7
+    },
+    {
+      "group": "E. embeddings",
+      "config": "bge-small-en-v1.5, hybrid + rerank",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.626,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 382.7
+    },
+    {
+      "group": "F. top-k",
+      "config": "top_k = 3",
+      "k": 3,
+      "hit@k": 1.0,
+      "precision@k": 0.694,
+      "recall@k": 0.977,
+      "mrr@10": 0.973,
+      "ms_per_query": 358.7
+    },
+    {
+      "group": "F. top-k",
+      "config": "top_k = 4",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 341.4
+    },
+    {
+      "group": "F. top-k",
+      "config": "top_k = 5",
+      "k": 5,
+      "hit@k": 1.0,
+      "precision@k": 0.552,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 341.1
+    },
+    {
+      "group": "F. top-k",
+      "config": "top_k = 6",
+      "k": 6,
+      "hit@k": 1.0,
+      "precision@k": 0.509,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 347.9
+    },
+    {
+      "group": "H. pool",
+      "config": "candidate_pool = 10",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.613,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 367.6
+    },
+    {
+      "group": "H. pool",
+      "config": "candidate_pool = 20",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.608,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 568.6
+    },
+    {
+      "group": "H. pool",
+      "config": "candidate_pool = 30",
+      "k": 4,
+      "hit@k": 1.0,
+      "precision@k": 0.608,
+      "recall@k": 1.0,
+      "mrr@10": 0.973,
+      "ms_per_query": 866.4
+    }
+  ],
+  "abstention_sweep": [
+    {
+      "threshold": -8,
+      "answerable_with_evidence_kept": "37/37",
+      "unanswerable_rejected_by_gate": "1/4"
+    },
+    {
+      "threshold": -6,
+      "answerable_with_evidence_kept": "37/37",
+      "unanswerable_rejected_by_gate": "1/4"
+    },
+    {
+      "threshold": -5,
+      "answerable_with_evidence_kept": "37/37",
+      "unanswerable_rejected_by_gate": "1/4"
+    },
+    {
+      "threshold": -4,
+      "answerable_with_evidence_kept": "37/37",
+      "unanswerable_rejected_by_gate": "1/4"
+    },
+    {
+      "threshold": -3,
+      "answerable_with_evidence_kept": "37/37",
+      "unanswerable_rejected_by_gate": "1/4"
+    },
+    {
+      "threshold": -2,
+      "answerable_with_evidence_kept": "37/37",
+      "unanswerable_rejected_by_gate": "2/4"
+    },
+    {
+      "threshold": -1,
+      "answerable_with_evidence_kept": "37/37",
+      "unanswerable_rejected_by_gate": "2/4"
+    },
+    {
+      "threshold": 0,
+      "answerable_with_evidence_kept": "36/37",
+      "unanswerable_rejected_by_gate": "2/4"
+    },
+    {
+      "threshold": 1,
+      "answerable_with_evidence_kept": "36/37",
+      "unanswerable_rejected_by_gate": "2/4"
+    },
+    {
+      "threshold": 2,
+      "answerable_with_evidence_kept": "35/37",
+      "unanswerable_rejected_by_gate": "2/4"
+    }
+  ],
+  "rerank_min_score": -4.0
+}

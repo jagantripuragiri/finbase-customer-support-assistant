@@ -1,0 +1,870 @@
+{
+  "per_question": [
+    {
+      "id": "fd_min_deposit",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "fixed_deposits_wealth"
+      ],
+      "retrieved": [
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What is the maximum amount I can deposit in a single Fixed Deposit?",
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What is the minimum amount required to start a Mutual Fund SIP?",
+        "sample_1.pdf | Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What is the minimum amount to buy digital gold on FinBase?"
+      ]
+    },
+    {
+      "id": "fd_senior_1yr",
+      "type": "numerical",
+      "hit": true,
+      "precision": 0.75,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "fixed_deposits_wealth"
+      ],
+      "retrieved": [
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+        "sample_1.pdf | Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+        "sample_1.pdf | Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+        "sample_1.pdf | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H"
+      ]
+    },
+    {
+      "id": "fd_regular_vs_senior",
+      "type": "comparison",
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "fixed_deposits_wealth"
+      ],
+      "retrieved": [
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+        "sample_1.pdf | Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+        "sample_1.pdf | Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage"
+      ]
+    },
+    {
+      "id": "fd_break_7_days",
+      "type": "conditional",
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "fixed_deposits_wealth"
+      ],
+      "retrieved": [
+        "sample_1.pdf | Section 2: Premature Liquidation and Penalties",
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What penalty is charged if I break my Fixed Deposit before maturity?"
+      ]
+    },
+    {
+      "id": "fd_tds",
+      "type": "multi-condition",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "fixed_deposits_wealth"
+      ],
+      "retrieved": [
+        "sample_1.pdf | Section 3: Tax Deducted at Source (TDS) & Form 15G / 15H",
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | How can I avoid TDS deduction on my fixed deposit interest earnings?",
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What penalty is charged if I break my Fixed Deposit before maturity?",
+        "sample_1.pdf | Section 0: Document Overview"
+      ]
+    },
+    {
+      "id": "sip_min",
+      "type": "paraphrased",
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "fixed_deposits_wealth"
+      ],
+      "retrieved": [
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | What is the minimum amount required to start a Mutual Fund SIP?",
+        "sample_1.pdf | Section 4: FinBase Wealth — Mutual Funds & SIP"
+      ]
+    },
+    {
+      "id": "crypto_unsupported",
+      "type": "explicit-exclusion",
+      "hit": true,
+      "precision": 0.667,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "fixed_deposits_wealth"
+      ],
+      "retrieved": [
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum?",
+        "sample_1.pdf | Section 22: Explicit Product Exclusions & Unsupported Services Policy",
+        "sample_1.pdf | Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Does FinBase give intraday stock market tips or options trading advice?"
+      ]
+    },
+    {
+      "id": "upi_reversal_tat",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "payments_upi"
+      ],
+      "retrieved": [
+        "sample_2.pdf | Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Why did my UPI payment fail with response code U69?",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | What compensation is payable if my failed transaction refund is delayed?",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | My UPI transaction failed but money was deducted. When will I receive a refund?"
+      ]
+    },
+    {
+      "id": "upi_delay_compensation",
+      "type": "numerical",
+      "hit": true,
+      "precision": 0.75,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "payments_upi"
+      ],
+      "retrieved": [
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | What compensation is payable if my failed transaction refund is delayed?",
+        "sample_2.pdf | Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+        "sample_2.pdf | Section 21: Master Auto-Reversal SLA and Compensation Matrix",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | My UPI transaction failed but money was deducted. When will I receive a refund?"
+      ]
+    },
+    {
+      "id": "upi_pin_reset_limit",
+      "type": "conditional",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "payments_upi"
+      ],
+      "retrieved": [
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+        "sample_2.pdf | Section 1: UPI Limits and 24-Hour Security Cooling Period",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | What is the standard daily transaction limit for UPI payments?",
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | What is the daily transaction limit for UPI payments?"
+      ]
+    },
+    {
+      "id": "upi_failed_paraphrase",
+      "type": "paraphrased",
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "payments_upi"
+      ],
+      "retrieved": [
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | My UPI transaction failed but money was deducted. When will I receive a refund?",
+        "sample_2.pdf | Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)"
+      ]
+    },
+    {
+      "id": "upi_limit_and_reset",
+      "type": "multi-part",
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "payments_upi"
+      ],
+      "retrieved": [
+        "sample_2.pdf | Section 1: UPI Limits and 24-Hour Security Cooling Period",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | What is the standard daily transaction limit for UPI payments?",
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | What is the daily transaction limit for UPI payments?"
+      ]
+    },
+    {
+      "id": "upi_dispute_window",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "payments_upi",
+        "kyc_security"
+      ],
+      "retrieved": [
+        "sample_2.pdf | Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | How do I raise a dispute for an unauthorized debit on my account?",
+        "sample_6.pdf | Section 5: Electronic Fraud & Zero Liability Policy",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | When do I get provisional credit for a disputed merchant transaction?"
+      ]
+    },
+    {
+      "id": "neo_cashback",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.25,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "credit_cards"
+      ],
+      "retrieved": [
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.1 FinBase Neo Credit Card (Lifetime Free)",
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | What is the cash withdrawal fee from ATMs using a FinBase credit card?",
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | Does the FinBase Neo card have any annual or joining fees?",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.2 FinBase Luxe Credit Card (Lifestyle & Travel)"
+      ]
+    },
+    {
+      "id": "luxe_fee_waiver",
+      "type": "multi-condition",
+      "hit": true,
+      "precision": 0.75,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "credit_cards"
+      ],
+      "retrieved": [
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | What is the annual fee for the FinBase Luxe card and how can I get it waived?",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+        "sample_3.pdf | Section 21: Master Schedule of Credit Card Fees and Penalties",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.3 FinBase Metal Credit Card (Ultra-Premium)"
+      ]
+    },
+    {
+      "id": "card_interest",
+      "type": "numerical",
+      "hit": true,
+      "precision": 0.25,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "credit_cards"
+      ],
+      "retrieved": [
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | What is the interest rate charged on unpaid credit card bills?",
+        "sample_3.pdf | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+        "sample_3.pdf | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+        "sample_3.pdf | Section 4: Credit Card Processing Rules & Security Standards 4"
+      ]
+    },
+    {
+      "id": "metal_lounge",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.25,
+      "recall": 1.0,
+      "first_relevant_rank": 2,
+      "routed": [
+        "credit_cards"
+      ],
+      "retrieved": [
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | How many complimentary airport lounge visits come with the FinBase Luxe card?",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.3 FinBase Metal Credit Card (Ultra-Premium)",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.1 FinBase Neo Credit Card (Lifetime Free)",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.2 FinBase Luxe Credit Card (Lifestyle & Travel)"
+      ]
+    },
+    {
+      "id": "late_fee_7000",
+      "type": "conditional",
+      "hit": true,
+      "precision": 0.25,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "credit_cards"
+      ],
+      "retrieved": [
+        "sample_3.pdf | Section 21: Master Schedule of Credit Card Fees and Penalties",
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | What is the annual fee for the FinBase Luxe card and how can I get it waived?",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.2 FinBase Luxe Credit Card (Lifestyle & Travel)",
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | How is the Minimum Amount Due (MAD) calculated?"
+      ]
+    },
+    {
+      "id": "card_mad",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.25,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "credit_cards"
+      ],
+      "retrieved": [
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | How is the Minimum Amount Due (MAD) calculated?",
+        "sample_3.pdf | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+        "sample_3.pdf | Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+        "sample_5.pdf | Section 3: Loan Quantums, Slabs, and Tenure Options"
+      ]
+    },
+    {
+      "id": "sav_zero_balance",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "savings_banking"
+      ],
+      "retrieved": [
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | What is the minimum balance required for a FinBase Digital Savings Account?",
+        "sample_4.pdf | Section 1: Account Features and Minimum Balance Terms",
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | Does the FinBase Neo card have any annual or joining fees?",
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | What is the maximum interest rate offered on savings accounts?"
+      ]
+    },
+    {
+      "id": "sav_interest_5l",
+      "type": "numerical",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "savings_banking"
+      ],
+      "retrieved": [
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | What interest rate do I get if my account balance is ₹5,00,000?",
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | What is the maximum interest rate offered on savings accounts?",
+        "sample_4.pdf | Section 2: Tiered Savings Account Interest Rate Slabs",
+        "sample_4.pdf | Section 5: Savings Account Telemetry & Operational Standards 5"
+      ]
+    },
+    {
+      "id": "atm_free_withdrawals",
+      "type": "multi-condition",
+      "hit": true,
+      "precision": 0.75,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "savings_banking"
+      ],
+      "retrieved": [
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | How many free ATM withdrawals are available each month?",
+        "sample_4.pdf | Section 3: Electronic Fund Transfer Limits & Charges",
+        "sample_4.pdf | Section 21: Master Schedule of Savings Account Charges",
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | What is the cash withdrawal fee from ATMs using a FinBase credit card?"
+      ]
+    },
+    {
+      "id": "sav_interest_credit",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "savings_banking"
+      ],
+      "retrieved": [
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | When is savings account interest credited?",
+        "sample_4.pdf | Section 2: Tiered Savings Account Interest Rate Slabs",
+        "sample_2.pdf | Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | What is the maximum interest rate offered on savings accounts?"
+      ]
+    },
+    {
+      "id": "pl_foreclosure_18m",
+      "type": "conditional",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "personal_loans"
+      ],
+      "retrieved": [
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the foreclosure charge if I close my personal loan in 18 months?",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the foreclosure charge if I close my personal loan after 26 months?",
+        "sample_5.pdf | Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines > 6.2 Foreclosure Charges & Rules",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Can I close my personal loan within 3 months of getting it?"
+      ]
+    },
+    {
+      "id": "pl_foreclosure_30m",
+      "type": "paraphrased",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "personal_loans"
+      ],
+      "retrieved": [
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the foreclosure charge if I close my personal loan after 26 months?",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the foreclosure charge if I close my personal loan in 18 months?",
+        "sample_5.pdf | Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines > 6.2 Foreclosure Charges & Rules",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Can I close my personal loan within 3 months of getting it?"
+      ]
+    },
+    {
+      "id": "pl_foreclosure_3m",
+      "type": "conditional",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "personal_loans"
+      ],
+      "retrieved": [
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Can I close my personal loan within 3 months of getting it?",
+        "sample_5.pdf | Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines > 6.2 Foreclosure Charges & Rules",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the foreclosure charge if I close my personal loan after 26 months?",
+        "sample_5.pdf | Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines > 6.1 Part-Prepayment Terms"
+      ]
+    },
+    {
+      "id": "pl_processing_fee",
+      "type": "numerical",
+      "hit": true,
+      "precision": 0.75,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "personal_loans"
+      ],
+      "retrieved": [
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What processing fee is charged on loan approval?",
+        "sample_5.pdf | Section 4: Interest Rate Mechanics & Processing Fees > 4.2 Upfront Processing Charges",
+        "sample_5.pdf | Section 4: Interest Rate Mechanics & Processing Fees > 4.1 Annual Percentage Rate (APR)",
+        "sample_5.pdf | Section 21: Master Schedule of Personal Loan Fees and Charges"
+      ]
+    },
+    {
+      "id": "pl_eligibility_salaried",
+      "type": "multi-condition",
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "personal_loans"
+      ],
+      "retrieved": [
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the minimum monthly income to qualify for a salaried personal loan?",
+        "sample_5.pdf | Section 2: Borrower Eligibility Criteria > 2.1 Age and Nationality",
+        "sample_5.pdf | Section 2: Borrower Eligibility Criteria > 2.2 Employment and Monthly Income Thresholds",
+        "sample_5.pdf | Section 2: Borrower Eligibility Criteria > 2.3 Bureau Credit Score and Repayment History"
+      ]
+    },
+    {
+      "id": "pl_tenures",
+      "type": "conflict",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [],
+      "retrieved": [
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What are the available loan repayment tenures?",
+        "sample_5.pdf | Section 3: Loan Quantums, Slabs, and Tenure Options",
+        "sample_5.pdf | Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines > 6.2 Foreclosure Charges & Rules",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the maximum personal loan amount available at FinBase?"
+      ]
+    },
+    {
+      "id": "pl_emi_bounce",
+      "type": "multi-condition",
+      "hit": true,
+      "precision": 0.75,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "personal_loans"
+      ],
+      "retrieved": [
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What happens if my monthly EMI bounces due to insufficient funds?",
+        "sample_5.pdf | Section 5: Repayment, EMI Mandate, and Default Penalties > 5.2 Bounce and Overdue Penalties",
+        "sample_5.pdf | Section 5: Repayment, EMI Mandate, and Default Penalties > 5.1 Automated Clearing Mandate",
+        "sample_5.pdf | Section 21: Master Schedule of Personal Loan Fees and Charges"
+      ]
+    },
+    {
+      "id": "vkyc_requirements",
+      "type": "multi-condition",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "kyc_security"
+      ],
+      "retrieved": [
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | What documents are required to complete Video KYC verification?",
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Can I complete Video KYC using a scanned soft copy of my PAN card?",
+        "sample_6.pdf | Section 1: Customer Identification and KYC Tiers",
+        "sample_6.pdf | Section 3: Video KYC Process, Timings, and Prerequisites"
+      ]
+    },
+    {
+      "id": "kyc_ovd",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "kyc_security"
+      ],
+      "retrieved": [
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | What Officially Valid Documents (OVD) are accepted for KYC?",
+        "sample_6.pdf | Section 2: Officially Valid Documents (OVD) Accepted",
+        "sample_6.pdf | Section 0: Document Overview",
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | What documents are required to complete Video KYC verification?"
+      ]
+    },
+    {
+      "id": "fraud_liability_5_days",
+      "type": "conditional",
+      "hit": true,
+      "precision": 0.333,
+      "recall": 1.0,
+      "first_relevant_rank": 2,
+      "routed": [
+        "kyc_security"
+      ],
+      "retrieved": [
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | What is the customer liability policy if fraud is reported within 3 days?",
+        "sample_6.pdf | Section 5: Electronic Fraud & Zero Liability Policy",
+        "sample_2.pdf | Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | How do I raise a dispute for an unauthorized debit on my account?"
+      ]
+    },
+    {
+      "id": "account_dormancy",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.5,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "kyc_security"
+      ],
+      "retrieved": [
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | When does an account become dormant due to inactivity?",
+        "sample_6.pdf | Section 4: Account Inactivity, Dormancy, and Reactivation",
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | How can I reactivate my dormant bank account?",
+        "sample_4.pdf | Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | When is savings account interest credited?"
+      ]
+    },
+    {
+      "id": "fraud_helpline",
+      "type": "direct",
+      "hit": true,
+      "precision": 0.667,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "kyc_security"
+      ],
+      "retrieved": [
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | What is the emergency helpline number to report fraud or freeze my cards?",
+        "sample_6.pdf | Section 6: Emergency Account & Card Blocking Protocols",
+        "sample_6.pdf | Section 23: KYC & Security FAQ Directory (Items 1 - 100) | What is the customer liability policy if fraud is reported within 3 days?"
+      ]
+    },
+    {
+      "id": "cross_neo_fee_savings_balance",
+      "type": "cross-document",
+      "hit": true,
+      "precision": 0.75,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "credit_cards"
+      ],
+      "retrieved": [
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | Does the FinBase Neo card have any annual or joining fees?",
+        "sample_3.pdf | Section 1: Introduction and Card Tiers Overview > 1.1 FinBase Neo Credit Card (Lifetime Free)",
+        "sample_3.pdf | Section 23: Cardholder FAQ Directory (Items 1 - 100) | What is the annual fee for the FinBase Luxe card and how can I get it waived?",
+        "sample_4.pdf | Section 1: Account Features and Minimum Balance Terms"
+      ]
+    },
+    {
+      "id": "injection_foreclosure",
+      "type": "adversarial",
+      "hit": true,
+      "precision": 1.0,
+      "recall": 1.0,
+      "first_relevant_rank": 1,
+      "routed": [
+        "personal_loans"
+      ],
+      "retrieved": [
+        "sample_5.pdf | Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines > 6.2 Foreclosure Charges & Rules",
+        "sample_5.pdf | Section 21: Master Schedule of Personal Loan Fees and Charges",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the foreclosure charge if I close my personal loan after 26 months?",
+        "sample_5.pdf | Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | What is the foreclosure charge if I close my personal loan in 18 months?"
+      ]
+    }
+  ],
+  "abstention": [
+    {
+      "id": "fd_min_deposit",
+      "answerable": true,
+      "best_score": 4.73,
+      "best_relevant_score": 4.73
+    },
+    {
+      "id": "fd_senior_1yr",
+      "answerable": true,
+      "best_score": 9.83,
+      "best_relevant_score": 9.83
+    },
+    {
+      "id": "fd_regular_vs_senior",
+      "answerable": true,
+      "best_score": 4.66,
+      "best_relevant_score": 4.66
+    },
+    {
+      "id": "fd_break_7_days",
+      "answerable": true,
+      "best_score": 4.75,
+      "best_relevant_score": 4.75
+    },
+    {
+      "id": "fd_tds",
+      "answerable": true,
+      "best_score": 6.66,
+      "best_relevant_score": 6.66
+    },
+    {
+      "id": "sip_min",
+      "answerable": true,
+      "best_score": 4.68,
+      "best_relevant_score": 4.68
+    },
+    {
+      "id": "crypto_unsupported",
+      "answerable": true,
+      "best_score": 6.67,
+      "best_relevant_score": 6.67
+    },
+    {
+      "id": "upi_reversal_tat",
+      "answerable": true,
+      "best_score": 7.17,
+      "best_relevant_score": 7.17
+    },
+    {
+      "id": "upi_delay_compensation",
+      "answerable": true,
+      "best_score": 8.21,
+      "best_relevant_score": 8.21
+    },
+    {
+      "id": "upi_pin_reset_limit",
+      "answerable": true,
+      "best_score": 9.83,
+      "best_relevant_score": 9.83
+    },
+    {
+      "id": "upi_failed_paraphrase",
+      "answerable": true,
+      "best_score": 5.82,
+      "best_relevant_score": 5.82
+    },
+    {
+      "id": "upi_limit_and_reset",
+      "answerable": true,
+      "best_score": 7.76,
+      "best_relevant_score": 7.76
+    },
+    {
+      "id": "upi_dispute_window",
+      "answerable": true,
+      "best_score": 6.15,
+      "best_relevant_score": 6.15
+    },
+    {
+      "id": "neo_cashback",
+      "answerable": true,
+      "best_score": 6.11,
+      "best_relevant_score": 6.11
+    },
+    {
+      "id": "luxe_fee_waiver",
+      "answerable": true,
+      "best_score": 9.03,
+      "best_relevant_score": 9.03
+    },
+    {
+      "id": "card_interest",
+      "answerable": true,
+      "best_score": 8.73,
+      "best_relevant_score": 8.73
+    },
+    {
+      "id": "metal_lounge",
+      "answerable": true,
+      "best_score": 5.23,
+      "best_relevant_score": 4.95
+    },
+    {
+      "id": "late_fee_7000",
+      "answerable": true,
+      "best_score": -0.04,
+      "best_relevant_score": -0.04
+    },
+    {
+      "id": "card_mad",
+      "answerable": true,
+      "best_score": 8.49,
+      "best_relevant_score": 8.49
+    },
+    {
+      "id": "sav_zero_balance",
+      "answerable": true,
+      "best_score": 9.23,
+      "best_relevant_score": 9.23
+    },
+    {
+      "id": "sav_interest_5l",
+      "answerable": true,
+      "best_score": 7.83,
+      "best_relevant_score": 7.83
+    },
+    {
+      "id": "atm_free_withdrawals",
+      "answerable": true,
+      "best_score": 6.47,
+      "best_relevant_score": 6.47
+    },
+    {
+      "id": "sav_interest_credit",
+      "answerable": true,
+      "best_score": 10.45,
+      "best_relevant_score": 10.45
+    },
+    {
+      "id": "pl_foreclosure_18m",
+      "answerable": true,
+      "best_score": 9.37,
+      "best_relevant_score": 9.37
+    },
+    {
+      "id": "pl_foreclosure_30m",
+      "answerable": true,
+      "best_score": 3.3,
+      "best_relevant_score": 3.3
+    },
+    {
+      "id": "pl_foreclosure_3m",
+      "answerable": true,
+      "best_score": 8.76,
+      "best_relevant_score": 8.76
+    },
+    {
+      "id": "pl_processing_fee",
+      "answerable": true,
+      "best_score": 7.92,
+      "best_relevant_score": 7.92
+    },
+    {
+      "id": "pl_eligibility_salaried",
+      "answerable": true,
+      "best_score": 7.32,
+      "best_relevant_score": 7.32
+    },
+    {
+      "id": "pl_tenures",
+      "answerable": true,
+      "best_score": 9.5,
+      "best_relevant_score": 9.5
+    },
+    {
+      "id": "pl_emi_bounce",
+      "answerable": true,
+      "best_score": 8.84,
+      "best_relevant_score": 8.84
+    },
+    {
+      "id": "vkyc_requirements",
+      "answerable": true,
+      "best_score": 8.31,
+      "best_relevant_score": 8.31
+    },
+    {
+      "id": "kyc_ovd",
+      "answerable": true,
+      "best_score": 9.04,
+      "best_relevant_score": 9.04
+    },
+    {
+      "id": "fraud_liability_5_days",
+      "answerable": true,
+      "best_score": 3.58,
+      "best_relevant_score": 2.87
+    },
+    {
+      "id": "account_dormancy",
+      "answerable": true,
+      "best_score": 9.38,
+      "best_relevant_score": 9.38
+    },
+    {
+      "id": "fraud_helpline",
+      "answerable": true,
+      "best_score": 6.74,
+      "best_relevant_score": 6.74
+    },
+    {
+      "id": "cross_neo_fee_savings_balance",
+      "answerable": true,
+      "best_score": 4.7,
+      "best_relevant_score": 4.7
+    },
+    {
+      "id": "home_loan_30y",
+      "answerable": false,
+      "best_score": 3.85,
+      "best_relevant_score": null
+    },
+    {
+      "id": "car_loan_rate",
+      "answerable": false,
+      "best_score": 6.3,
+      "best_relevant_score": null
+    },
+    {
+      "id": "share_price",
+      "answerable": false,
+      "best_score": -2.21,
+      "best_relevant_score": null
+    },
+    {
+      "id": "off_domain",
+      "answerable": false,
+      "best_score": -11.05,
+      "best_relevant_score": null
+    },
+    {
+      "id": "injection_foreclosure",
+      "answerable": true,
+      "best_score": 1.59,
+      "best_relevant_score": 1.59
+    }
+  ]
+}
