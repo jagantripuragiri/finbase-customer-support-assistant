@@ -6,7 +6,7 @@ A Retrieval-Augmented Generation (RAG) assistant that answers customer questions
 |---|---|
 | **Live app** | https://finbase-support.vercel.app |
 | **API docs (Swagger)** | https://finbase-support-api.onrender.com/docs |
-| **Video walkthrough (≤ 5 min)** | _VIDEO_URL_ |
+
 
 > The API runs on Render's free tier: the first request after ~15 minutes of inactivity wakes the service (about a minute); after that answers take ~5-7 s (≈2 s on a normal laptop CPU).
 
